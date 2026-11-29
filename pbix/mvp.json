@@ -1,0 +1,19 @@
+
+{
+  "name": "Armenia Business Pulse",
+  "dataColors": [
+    "#142B4A",
+    "#087E8B",
+    "#35A7A0",
+    "#6C8EBF",
+    "#E6A23C",
+    "#E76F51",
+    "#8B95A5"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#263445",
+  "tableAccent": "#087E8B",
+  "good": "#35A7A0",
+  "neutral": "#E6A23C",
+  "bad": "#E76F51"
+}
