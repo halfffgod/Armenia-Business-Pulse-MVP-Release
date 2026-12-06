@@ -434,6 +434,11 @@ The snapshot comparison chart is intended to retain both Q2 and Q3 even
 when the slicer selection changes. The other visuals respond to the
 selected snapshot.
 
+<img width="2244" height="1258" alt="Screenshot 2026-12-06 180800" src="https://github.com/user-attachments/assets/cb6a5b05-5cbc-4a11-8d5f-3e05544ab7a7" />
+
+
+
+
 ### Page 2 --- Taxpayer Rankings
 
 The second page is under construction. Planned components include: - Top
