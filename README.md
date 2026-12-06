@@ -424,6 +424,8 @@ Taxes & Fees - VAT & Excise Refunds
 The first report page provides a high-level view of the selected
 snapshot.
 
+<img width="2244" height="1258" alt="Screenshot 2026-12-06 180800" src="https://github.com/user-attachments/assets/cb6a5b05-5cbc-4a11-8d5f-3e05544ab7a7" />
+
 Current components: - Snapshot period slicer - Total Tax Payments card -
 Taxpayer Count card - Average Tax Payments card - Top 10 Share card -
 Total Tax Payments by Snapshot comparison chart - Payment Authority
@@ -433,9 +435,6 @@ explaining that payment figures are cumulative YTD amounts
 The snapshot comparison chart is intended to retain both Q2 and Q3 even
 when the slicer selection changes. The other visuals respond to the
 selected snapshot.
-
-<img width="2244" height="1258" alt="Screenshot 2026-12-06 180800" src="https://github.com/user-attachments/assets/cb6a5b05-5cbc-4a11-8d5f-3e05544ab7a7" />
-
 
 
 
