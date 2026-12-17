@@ -456,7 +456,7 @@ Current components:
 - Taxpayer Ranking Details table
 
 
-<img width="2234" height="1244" alt="Screenshot 2026-12-17 174718" src="https://github.com/user-attachments/assets/c3840518-f9f1-4be7-8e03-e73a2bb813d4" />
+<img width="2240" height="1260" alt="Screenshot 2026-12-17 175307" src="https://github.com/user-attachments/assets/e6547c6e-5019-4cea-bbbf-201363297f1b" />
 
 
 The ranking charts use the SRC-published `rank` field to define the Top 20 and Top 10 populations and display companies by `total_payments`. The detailed table includes the published rank, company name, total payments, tax ID, and reported location.
