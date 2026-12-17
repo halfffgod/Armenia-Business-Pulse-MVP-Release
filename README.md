@@ -424,7 +424,9 @@ Taxes & Fees - VAT & Excise Refunds
 The first report page provides a high-level view of the selected
 snapshot.
 
+
 <img width="2244" height="1258" alt="Screenshot 2026-12-06 180800" src="https://github.com/user-attachments/assets/cb6a5b05-5cbc-4a11-8d5f-3e05544ab7a7" />
+
 
 Current components: - Snapshot period slicer - Total Tax Payments card -
 Taxpayer Count card - Average Tax Payments card - Top 10 Share card -
@@ -452,6 +454,10 @@ Current components:
 - Top 20 Taxpayers horizontal bar chart
 - Top 10 Taxpayers horizontal bar chart
 - Taxpayer Ranking Details table
+
+
+<img width="2234" height="1244" alt="Screenshot 2026-12-17 174718" src="https://github.com/user-attachments/assets/c3840518-f9f1-4be7-8e03-e73a2bb813d4" />
+
 
 The ranking charts use the SRC-published `rank` field to define the Top 20 and Top 10 populations and display companies by `total_payments`. The detailed table includes the published rank, company name, total payments, tax ID, and reported location.
 
