@@ -440,12 +440,24 @@ selected snapshot.
 
 ### Page 2 --- Taxpayer Rankings
 
-The second page is under construction. Planned components include: - Top
-20 taxpayer ranking - Top 10 taxpayer comparison - Detailed taxpayer
-ranking table - Snapshot-based ranking analysis - Top 10 membership and
-rank-movement analysis
+The second report page focuses on the largest taxpayers in the selected SRC snapshot and provides both a ranked overview and a detailed taxpayer table.
 
-This page will be reviewed and refined before it is considered complete.
+Current components:
+
+- Snapshot period slicer with Q2 and Q3 selections
+- Total Tax Payments card
+- Taxpayer Count card
+- Top 10 Tax Payments card
+- Top 10 Share card
+- Top 20 Taxpayers horizontal bar chart
+- Top 10 Taxpayers horizontal bar chart
+- Taxpayer Ranking Details table
+
+The ranking charts use the SRC-published `rank` field to define the Top 20 and Top 10 populations and display companies by `total_payments`. The detailed table includes the published rank, company name, total payments, tax ID, and reported location.
+
+The slicer allows the report viewer to select either snapshot or both. When both snapshots are selected, the cards and table aggregate/include records from both reporting periods. These combined values are a multi-snapshot view, **not** a single-period total and should not be interpreted as a standalone annual or quarterly figure. For period-specific ranking analysis, select one snapshot at a time.
+
+As with the rest of the report, payment figures are cumulative year-to-date (YTD) amounts. The published SRC rank is preserved rather than recalculated from the payment values.
 
 ## Selected findings
 
@@ -659,8 +671,8 @@ Power BI.
 
 ### In progress
 
--   [ ] Complete and validate the Taxpayer Rankings page
--   [ ] Refine Power BI report layout and interactions
+-   [x] Complete the Taxpayer Rankings page
+-   [ ] Refine remaining Power BI report layout and interactions
 -   [ ] Complete the remaining report pages
 
 ### Planned extensions
